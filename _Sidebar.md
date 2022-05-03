@@ -1,6 +1,6 @@
 ### Navigation
 
-- [Home](#wiki)
-- [Characters](#wiki/characters)
-- [Locations](#wiki/locations)
-- [Items](#wiki/items)
+- [Home](/DRincs-Productions/ABFD-assert/wiki)
+- [Characters](/DRincs-Productions/ABFD-assert/wiki/characters)
+- [Locations](/DRincs-Productions/ABFD-assert/wiki/locations)
+- [Items](/DRincs-Productions/ABFD-assert/wiki/items)
