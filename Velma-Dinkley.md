@@ -11,3 +11,7 @@
 - [Cardigan Outfit](https://www.daz3d.com/cardigan-outfit-for-genesis-8-female-s)
 
 ## Expressions
+
+
+
+![face](/DRincs-Productions/ABFD-assert/blob/main/Characters/School%20Class%205B/Velma%20Dinkley.webp)
