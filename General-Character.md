@@ -64,10 +64,6 @@
 
 - Inked [19](https://www.daz3d.com/inked-vol22-just-portraits-for-genesis-8-females), [22](https://www.daz3d.com/inked-vol19-the-little-things-2-for-genesis-8-females)
 
-## Genitals
-
-- [Golden Palace for Genesis 8 Female](https://f95zone.to/threads/golden-palace-for-genesis-8-female-g8-1f-patch-v2-december-2018.31217/)
-- [Dicktator](https://f95zone.to/threads/dicktator-for-genesis-8-male-v0-3-g8m-g8-1m.20240/) & [Texture Wizard](https://f95zone.to/threads/texture-wizard-2019-12.21464/) - [Guide](https://attachments.f95zone.to/2020/03/598668_Wibble_Guide.pdf)
 
 ## Components
 
