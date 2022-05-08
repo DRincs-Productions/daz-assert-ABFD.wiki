@@ -1,4 +1,3 @@
-- [Skin](https://github.com/DonRP/ABFD-3D/tree/master/characters/MC's%20family/Emily)
 - [Albany](https://www.daz3d.com/albany-hd-for-genesis-8-female)
 - [Honni 8](https://www.daz3d.com/honni-8)
 - [Tara 2 HD](https://www.daz3d.com/tara-2-hd-for-victoria-7-victoria-8)
