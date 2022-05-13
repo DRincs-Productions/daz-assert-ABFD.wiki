@@ -94,7 +94,6 @@
 
 ## Morphs Zev0
 
-- [Zev0 200 Plus Head and Face Morphs](https://www.daz3d.com/200-plus-head-and-face-morphs-bundle-for-genesis-8-female-s-and-male-s)
 - Zev0 Aging Face Details [Female(s)](https://www.daz3d.com/aging-face-details-hd-for-genesis-3-and-8-females) & [Male(s)](https://www.daz3d.com/aging-face-details-hd-for-genesis-3-and-8-males)
 - [Zev0 Bend Control](https://www.daz3d.com/bend-control-bundle-for-genesis-8-female-s-and-male-s)
 - [Zev0 Body Diversity Morphs](https://www.daz3d.com/body-diversity-morphs-for-genesis-8-females)
