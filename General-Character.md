@@ -96,10 +96,6 @@
 
 - [Z Sensuous Lip Morphs](https://www.daz3d.com/z-sensuous-lip-morphs-for-genesis-8-female)
 
-## Morphs EJ
-
-- EJ Body Shape And Detail [Female(s)](https://www.daz3d.com/ej-body-shape-and-detail-morphs-for-genesis-8-female-s) & [Male(s)](https://www.daz3d.com/ej-body-shape-and-detail-morphs-for-genesis-8-male-s)
-- EJ Face Morphs and Details [Female(s)](https://www.daz3d.com/ej-face-morphs-and-details-for-genesis-8-females) & [Male(s)](https://www.daz3d.com/ej-face-morphs-and-details-for-genesis-8-male)
 
 ## Morphs Zev0
 
