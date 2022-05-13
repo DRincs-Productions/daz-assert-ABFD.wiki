@@ -70,7 +70,6 @@
 
 ## Morphs
 
-- [Daz Originals Morphs](https://f95zone.to/threads/daz3d-morph-bundle-gen8-unofficial-bundle.19345/)
 - Genesis 8 Female Body Morph Resource Kit [1](https://www.daz3d.com/genesis-8-female-body-morph-resource-kit), [2](https://www.daz3d.com/genesis-8-female-body-morph-resource-kit-2), & [3](https://www.daz3d.com/genesis-8-female-body-morph-resource-kit-3)
 - Hips Waist Stomach Morphs [Vol 1](https://www.renderosity.com/rr/mod/bcs/hips-waist-stomach-morphs-for-g8f-vol-1/121656) & [Vol 2](https://www.renderosity.com/rr/mod/bcs/?ViewProduct=128553)
 - [Killer Legs 2.0 Morphs](https://www.daz3d.com/killer-legs-2-0-morphs-for-genesis-8-female)
