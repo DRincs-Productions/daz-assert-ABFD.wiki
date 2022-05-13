@@ -60,13 +60,6 @@
 - Inked [19](https://www.daz3d.com/inked-vol22-just-portraits-for-genesis-8-females), [22](https://www.daz3d.com/inked-vol19-the-little-things-2-for-genesis-8-females)
 
 
-## Components
-
-- [SY Naturally Flushed](https://www.daz3d.com/sy-naturally-flushed-genesis-8)
-- [Ultimate Freckles](https://www.daz3d.com/ultimate-freckles-for-genesis-8-and-3-females-and-males)
-- [Sun-kissed Facial Freckles](https://www.daz3d.com/sun-kissed-facial-freckles-for-genesis-3-8-and-81-females)
-- [Iray WetFX 2](https://www.daz3d.com/iray-wetfx-2)
-
 ## Morphs
 
 - Genesis 8 Female Body Morph Resource Kit [1](https://www.daz3d.com/genesis-8-female-body-morph-resource-kit), [2](https://www.daz3d.com/genesis-8-female-body-morph-resource-kit-2), & [3](https://www.daz3d.com/genesis-8-female-body-morph-resource-kit-3)
@@ -108,7 +101,4 @@
 ## Tools
 
 - [SY Clothing Breast Helper](https://www.daz3d.com/sy-clothing-breast-helper-genesis-8-female)
-- [Skin Shading Bundle](https://www.daz3d.com/skin-shading-bundle)
-- [Zev0 Brow Remover](https://www.daz3d.com/brow-remover-for-daz-studio)
-- [Zev0 Skin Builder 8](https://www.daz3d.com/skin-builder-8-for-genesis-8-females)
 - [XTransfer](https://www.daz3d.com/xtransfer--genesis-3-to-genesis-8-converter)
