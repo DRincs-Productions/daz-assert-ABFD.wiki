@@ -55,11 +55,6 @@
 - [Easy Bras for Genesis](https://www.daz3d.com/easy-bras-for-genesis-8-and-81-females)
 - [Sexy Skinz - Panties Collection](https://www.daz3d.com/sexy-skinz--panties-collection-for-genesis-81-females)
 
-### Piercing
-
-- Piercing Collection [Female](https://www.daz3d.com/piercing-collection-for-genesis-8-female-s) & [Male](https://www.daz3d.com/piercing-collection-for-genesis-8-male-s)
-- Alternative Piercing [Female](https://www.daz3d.com/alternative-piercing-pack-for-genesis-8-female) & [Male](https://www.daz3d.com/alternative-piercing-pack-for-genesis-8-male)
-
 ### Tattoo
 
 - Inked [19](https://www.daz3d.com/inked-vol22-just-portraits-for-genesis-8-females), [22](https://www.daz3d.com/inked-vol19-the-little-things-2-for-genesis-8-females)
