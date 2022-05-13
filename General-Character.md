@@ -65,7 +65,6 @@
 - [SY Naturally Flushed](https://www.daz3d.com/sy-naturally-flushed-genesis-8)
 - [Ultimate Freckles](https://www.daz3d.com/ultimate-freckles-for-genesis-8-and-3-females-and-males)
 - [Sun-kissed Facial Freckles](https://www.daz3d.com/sun-kissed-facial-freckles-for-genesis-3-8-and-81-females)
-- [Lickalicious](https://www.renderosity.com/rr/mod/bcs/index.php?ViewProduct=136496)
 - [Iray WetFX 2](https://www.daz3d.com/iray-wetfx-2)
 
 ## Morphs
