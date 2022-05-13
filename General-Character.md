@@ -96,11 +96,9 @@
 
 - [Zev0 200 Plus Head and Face Morphs](https://www.daz3d.com/200-plus-head-and-face-morphs-bundle-for-genesis-8-female-s-and-male-s)
 - Zev0 Aging Face Details [Female(s)](https://www.daz3d.com/aging-face-details-hd-for-genesis-3-and-8-females) & [Male(s)](https://www.daz3d.com/aging-face-details-hd-for-genesis-3-and-8-males)
-- [Zev0 Aging Morphs](https://www.daz3d.com/aging-morphs-bundle-for-genesis-8-female-s-and-male-s)
 - [Zev0 Bend Control](https://www.daz3d.com/bend-control-bundle-for-genesis-8-female-s-and-male-s)
 - [Zev0 Body Diversity Morphs](https://www.daz3d.com/body-diversity-morphs-for-genesis-8-females)
 - [Zev0 Body Mixer Bundle](https://www.daz3d.com/body-mixer-bundle-for-genesis-3-and-8-male-and-female)
-- Zev0 Growing Up [Female(s)](https://www.daz3d.com/growing-up-for-genesis-8-female-s)  & [Male(s)](https://www.daz3d.com/growing-up-for-genesis-8-male-s)
 - [Zev0 Growing Up Faces](https://www.daz3d.com/growing-up-faces-for-genesis-3--8-females)
 - [Zev0 Skin Folds & Creases HD](https://www.daz3d.com/skin-folds-creases-hd-for-genesis-3-and-8-bundle)
 - [Zev0 Vascularity HD](https://www.daz3d.com/vascularity-hd-for-genesis-8-female-and-male)
