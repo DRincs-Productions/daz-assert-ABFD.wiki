@@ -100,7 +100,6 @@
 - [Zev0 Body Diversity Morphs](https://www.daz3d.com/body-diversity-morphs-for-genesis-8-females)
 - [Zev0 Body Mixer Bundle](https://www.daz3d.com/body-mixer-bundle-for-genesis-3-and-8-male-and-female)
 - [Zev0 Skin Folds & Creases HD](https://www.daz3d.com/skin-folds-creases-hd-for-genesis-3-and-8-bundle)
-- [Zev0 Vascularity HD](https://www.daz3d.com/vascularity-hd-for-genesis-8-female-and-male)
 
 ## Morphs & Pose
 
