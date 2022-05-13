@@ -75,8 +75,6 @@
 - Hips Waist Stomach Morphs [Vol 1](https://www.renderosity.com/rr/mod/bcs/hips-waist-stomach-morphs-for-g8f-vol-1/121656) & [Vol 2](https://www.renderosity.com/rr/mod/bcs/?ViewProduct=128553)
 - [Killer Legs 2.0 Morphs](https://www.daz3d.com/killer-legs-2-0-morphs-for-genesis-8-female)
 - (currently used only for MC) Spicy Fusion [Female(s)](http://www.daz3d.com/spicy-fusion-for-200-plus-for-genesis-8-female) & [Male(s)](http://www.daz3d.com/spicy-fusion-for-200-plus-for-genesis-8-male)
-- [Super Curves Remastered](https://www.renderosity.com/rr/mod/bcs/super-curves-body-morphs-g8f/144201)
-- [Super Geometry Remastered](https://www.renderosity.com/rr/mod/bcs/super-geometry-remastered-g8-and-8-1-female-s-/144817)
 
 
 
