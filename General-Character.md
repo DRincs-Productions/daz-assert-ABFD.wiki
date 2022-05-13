@@ -86,11 +86,6 @@
 
 
 
-### Glute
-
-- [Z Natural Glute Morphs and Pose](https://www.daz3d.com/z-natural-glute-morphs-and-pose-mega-set-for-genesis-8-and-81-females)
-- (cercare di rimuoverlo) [Soto Glutes Utilities](http://www.daz3d.com/glutes-utilities-for-genesis-8-females)
-- [Glutes Morphs for G8F Vol 1](https://www.renderosity.com/rr/mod/bcs/glutes-morphs-for-g8f-vol-1/121457)
 
 ## Morphs to accentuate corruption
 
