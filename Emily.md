@@ -4,6 +4,7 @@
 - [Daphne](https://www.daz3d.com/daphne-for-olympia-8)
 - [Shan](https://www.daz3d.com/shan-hd-for-genesis-8-female)
 - [Ellisea Hair](https://www.daz3d.com/ellisea-hair-for-genesis-3--8-females)
+- [The Agma](https://www.daz3d.com/the-agma-bundle)
 
 ### Jewelry
 
