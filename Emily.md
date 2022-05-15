@@ -7,8 +7,7 @@
 
 ### Jewelry
 
-- [Colorful Jewelry](http://www.daz3d.com/colorful-jewelry-for-genesis-8-females)
-- [Sweet Night Lingerie](https://www.renderosity.com/rr/mod/bcs/sweet-night-lingerie-set-for-genesis-8-females/140756)
+- [Zodiac Chain and Charms](https://www.daz3d.com/zodiac-chain-and-charms-for-genesis-8-females)
 
 ### Home dress 01
 
