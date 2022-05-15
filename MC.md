@@ -7,6 +7,8 @@
 - [Garrett](https://www.daz3d.com/garrett-for-michael-8)
 - [Heart Throb Hair](https://www.daz3d.com/heart-throb-hair-for-genesis-3-males) & [Colors](https://www.daz3d.com/colors-for-heart-throb-hair)
 - [Classic Side](https://www.daz3d.com/classic-side-part-hair-for-genesis-3-and-8)
+- [Male(s)](http://www.daz3d.com/spicy-fusion-for-200-plus-for-genesis-8-male)
+
 
 ## Clotes 
 
