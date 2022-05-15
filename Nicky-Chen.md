@@ -1,7 +1,4 @@
 
-
-- (Eliminato) [Kayo 8](https://www.daz3d.com/kayo-8)
-- (Eliminato) [Allen Hair](https://www.daz3d.com/allen-hair-for-genesis-8)
 - [Saber HD](https://www.daz3d.com/saber-hd-for-genesis-81-female)
 - [Sporty Ponytail Hair](https://www.daz3d.com/sporty-ponytail-hair-and-oot-hairblending-2-0-for-genesis-3-female-s)
 
