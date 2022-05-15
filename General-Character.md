@@ -82,12 +82,14 @@
 - [Z Sensuous Lip Morphs](https://www.daz3d.com/z-sensuous-lip-morphs-for-genesis-8-female)
 
 
+## Morphs Zev0
 
-## Morphs & Pose
+- [Zev0 Bend Control](https://www.daz3d.com/bend-control-bundle-for-genesis-8-female-s-and-male-s)
+- [Zev0 Body Diversity Morphs](https://www.daz3d.com/body-diversity-morphs-for-genesis-8-females)
+- [Zev0 Body Mixer Bundle](https://www.daz3d.com/body-mixer-bundle-for-genesis-3-and-8-male-and-female)
+- [Zev0 Skin Folds & Creases HD](https://www.daz3d.com/skin-folds-creases-hd-for-genesis-3-and-8-bundle)
 
-- [Z Beautifully Strong](https://www.daz3d.com/z-beautifully-strong-shape-and-pose-mega-set)
-- [Z All About Action Shape](https://www.daz3d.com/z-all-about-action-shape-and-pose-mega-set)
-- [Z Exotic Beauty Shape](https://www.daz3d.com/z-exotic-beauty-shape-and-poses-mega-set)
+
 
 ## Tools
 
