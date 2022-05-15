@@ -63,7 +63,6 @@
 ## Morphs
 
 - Genesis 8 Female Body Morph Resource Kit [1](https://www.daz3d.com/genesis-8-female-body-morph-resource-kit), [2](https://www.daz3d.com/genesis-8-female-body-morph-resource-kit-2), & [3](https://www.daz3d.com/genesis-8-female-body-morph-resource-kit-3)
-- (currently used only for MC) Spicy Fusion [Female(s)](http://www.daz3d.com/spicy-fusion-for-200-plus-for-genesis-8-female) & [Male(s)](http://www.daz3d.com/spicy-fusion-for-200-plus-for-genesis-8-male)
 
 
 
