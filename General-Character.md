@@ -28,7 +28,7 @@
 - [My Rules](https://www.daz3d.com/my-rules--expressions-for-genesis-8-male-and-christian-8)
 
 ## Hair
-
+- Shaved Hair V2 [Females](https://www.daz3d.com/shaved-hair-v2-for-genesis-81-females) & [Males](https://www.daz3d.com/shaved-hair-v2-for-genesis-81-males)
 - [ColorWerks Hair Shaders](https://www.daz3d.com/colorwerks-hair-shaders-for-iray)
 
 ## Clothes
