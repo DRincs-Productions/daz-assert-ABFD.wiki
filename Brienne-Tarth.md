@@ -9,3 +9,4 @@
 - [dForce Gym Brat Outfit](https://www.daz3d.com/dforce-gym-brat-outfit-for-genesis-8-females) & [Textures](https://www.daz3d.com/dforce-gym-brat-outfit-textures)
 
 ## Expressions
+- [Viking Warrior Expressive](https://www.daz3d.com/viking-warrior-expressive-for-freja-8-and-genesis-8-female)
