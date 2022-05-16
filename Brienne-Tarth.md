@@ -1,7 +1,7 @@
 - [Freja 8](https://www.daz3d.com/freja-8-viking-maiden-bundle)
 - [Angharad 8](https://www.daz3d.com/angharad-8)
 - [Gertha for G8 and G8.1](https://www.renderosity.com/rr/mod/bcs/gertha-for-g8-and-g8-1-females/151256)
-- [MRL Warrior Hair](https://www.daz3d.com/mrl-warrior-hair-for-genesis-8-female) (Too heavy)
+- [MRL Warrior Hair](https://www.daz3d.com/mrl-warrior-hair-for-genesis-8-female) (Too heavy and poor quality, if you have a possibility to change)
 
 ### Normal Clotes 01
 
