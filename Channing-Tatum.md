@@ -1,0 +1,3 @@
+- [Maxx](https://www.daz3d.com/maxx-hd-mega-pack-for-the-brute-8)
+- [The Brute 8](https://www.daz3d.com/the-brute-8)
+- [Pattern Hair](https://www.daz3d.com/pattern-hair-for-genesis-3-and-8)
