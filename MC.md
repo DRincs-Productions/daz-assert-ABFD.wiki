@@ -9,7 +9,6 @@
 - [Classic Side](https://www.daz3d.com/classic-side-part-hair-for-genesis-3-and-8)
 - Spicy Fusion [Male(s)](http://www.daz3d.com/spicy-fusion-for-200-plus-for-genesis-8-male)
 
-
 ## Clotes 
 
 ### Normal Clotes 01
@@ -24,6 +23,9 @@
 
 - [Emotional Guy](https://www.daz3d.com/emotional-guy-expressions-for-genesis-8-male-s-and-owen-8)
 - [Modern Man](https://www.daz3d.com/modern-man--expressions-for-genesis-8-male-and-diego-8)
+
+## Pose
+- [Teen](https://github.com/DRincs-Productions/daz-assert-posing/wiki/Pose#teen)
 
 # MC Young
 - [SP Hair 007](https://www.daz3d.com/sp-hair-007-for-genesis-3-and-8-males)
