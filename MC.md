@@ -19,6 +19,10 @@
 
 - [Hipster Outfit](https://www.daz3d.com/hipster-outfit-for-genesis-8-male-s)
 
+## Special Shoes 
+Trail Running Shoes 5 Male
+
+
 ## Expressions
 
 - [Emotional Guy](https://www.daz3d.com/emotional-guy-expressions-for-genesis-8-male-s-and-owen-8)
