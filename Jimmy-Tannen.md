@@ -1,9 +1,11 @@
 
-- [Alistair HD](https://www.daz3d.com/alistair-hd-for-genesis-8-male)
 - [Ezra](https://www.daz3d.com/ezra-for-the-brute-8)
 - [The Brute 8](https://www.daz3d.com/the-brute-8-pro-bundle)
 - [Spiky Hair](https://www.daz3d.com/spiky-hair-for-genesis-3-and-8)
 
+### Skin
+
+- [Alistair HD](https://www.daz3d.com/alistair-hd-for-genesis-8-male)
 ## Clothes
 ##### Normal Clothes 01
 
