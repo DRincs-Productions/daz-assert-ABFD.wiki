@@ -2,6 +2,7 @@
 - [Ezra](https://www.daz3d.com/ezra-for-the-brute-8)
 - [The Brute 8](https://www.daz3d.com/the-brute-8-pro-bundle)
 - [Spiky Hair](https://www.daz3d.com/spiky-hair-for-genesis-3-and-8)
+- [Pedro](https://www.renderosity.com/rr/mod/bcs/pedro-for-genesis-8-male/143953)
 
 ### Skin
 
