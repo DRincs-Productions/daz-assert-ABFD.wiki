@@ -1,11 +1,14 @@
-Teen Kaylee 8
-Emmeline
-Osuine
-HP Zelie
-Olympia 8
-OOT Marigold Hair
-Osuine
-Zelie
+* Teen Kaylee 8
+* Emmeline
+* Osuine
+* HP Zelie
+* Olympia 8
+* OOT Marigold Hair
+* Osuine
+* Zelie
+
+## Expression
+![image](https://user-images.githubusercontent.com/67595890/172046465-208cfd43-4a99-4497-af51-6b7aee5aacb1.png)
 
 
 ## Fix
