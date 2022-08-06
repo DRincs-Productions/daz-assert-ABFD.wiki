@@ -33,9 +33,10 @@
 - [ColorWerks Hair Shaders](https://www.daz3d.com/colorwerks-hair-shaders-for-iray)
 ### Wet
 
-https://www.daz3d.com/side-layered-messy-hair-with-dforce-for-genesis-8-females
-https://www.daz3d.com/summer-wet-hair-for-genesis-3-female-s
-https://www.daz3d.com/short-wet-hair-for-genesis-8-male-s-and-female-s
+* https://www.daz3d.com/side-layered-messy-hair-with-dforce-for-genesis-8-females
+* https://www.daz3d.com/summer-wet-hair-for-genesis-3-female-s
+* https://www.daz3d.com/short-wet-hair-for-genesis-8-male-s-and-female-s
+* https://www.daz3d.com/dforce-classic-wet-hair-for-genesis-8-and-81-females
 
 ## Clothes
 
