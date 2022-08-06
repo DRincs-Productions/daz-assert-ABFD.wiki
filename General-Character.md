@@ -62,6 +62,10 @@
 - [Easy Bras for Genesis](https://www.daz3d.com/easy-bras-for-genesis-8-and-81-females)
 - [Sexy Skinz - Panties Collection](https://www.daz3d.com/sexy-skinz--panties-collection-for-genesis-81-females)
 
+## Wet
+https://www.renderosity.com/rr/mod/bcs/dz-g8m-wetz/145767
+https://www.daz3d.com/dforce-hd-wet-and-dry-classic-dress-for-genesis-8-females
+
 ### Tattoo
 
 - Inked [19](https://www.daz3d.com/inked-vol22-just-portraits-for-genesis-8-females), [22](https://www.daz3d.com/inked-vol19-the-little-things-2-for-genesis-8-females)
