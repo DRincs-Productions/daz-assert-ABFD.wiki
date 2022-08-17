@@ -1,8 +1,7 @@
 
 
 - [Mrs Chow 8](https://www.daz3d.com/mrs-chow-8)
-- [Helena](https://www.daz3d.com/helena-hair-for-genesis-3--8-females)
-##
+- [Helena Hair](https://www.daz3d.com/helena-hair-for-genesis-3--8-females)
 
 ### Home dress 01
 
