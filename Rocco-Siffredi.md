@@ -1,5 +1,5 @@
 
-- [Wolfgang 8.1](https://www.daz3d.com/wolfgang-81)
+- [Wolfgang 8.1](https://www.daz3d.com/wolfgang-81) & [HD](https://www.daz3d.com/wolfgang-81-hd-add-on)
 - [Curly Hair and Facial](https://www.daz3d.com/curly-hair-and-facial-hair-for-genesis-8-males)
 
 ### School Clotes 01
