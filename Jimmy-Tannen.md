@@ -14,8 +14,5 @@
 
 - [Strong Man](https://www.daz3d.com/strong-man--expressions-for-genesis-8-male-and-the-brute-8)
 
-
-
-
-
+## Texture
 - [Mega](https://mega.nz/folder/r4FWDSCI#wTaLnlptO7mQgq13xjIGMw)
