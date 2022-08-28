@@ -5,7 +5,7 @@
 - [Pedro](https://www.renderosity.com/rr/mod/bcs/pedro-for-genesis-8-male/143953)
 - [Alistair HD](https://www.daz3d.com/alistair-hd-for-genesis-8-male)
 ## Clothes
-##### Normal Clothes 01
+### Normal Clothes 01
 
 - [Summer Time](https://www.daz3d.com/summer-time-outfit-for-genesis-3-and-genesis-8-male-s)
 - [Basketball Kit](https://www.daz3d.com/basketball-kit-for-genesis-3-8-males)
