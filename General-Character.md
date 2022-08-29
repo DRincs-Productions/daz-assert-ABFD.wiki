@@ -51,6 +51,8 @@
 - [Mobility Equipment](https://www.daz3d.com/mobility-equipment-for-genesis-2-3-and-8-males-s-and-female-s)
 - [Unisex Jewelry](https://www.daz3d.com/unisex-jewelry-for-genesis-8-males--females)
 
+* [Gauged Ears](https://www.daz3d.com/gauged-ears-for-genesis-8-male-s)
+
 ## Man Underwear
 
 - [Intimates for Genesis 8 Male](https://www.daz3d.com/intimates-for-genesis-8-male-s)
