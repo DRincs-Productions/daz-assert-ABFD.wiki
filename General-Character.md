@@ -10,22 +10,6 @@
 - [Maxx HD Mega](https://www.daz3d.com/maxx-hd-mega-pack-for-the-brute-8)
 - [Darius 8](https://www.daz3d.com/darius-8)
 
-## Expression
-
-- G8 Expressions for G8.1 [Female](https://f95zone.to/threads/g8f-expressions-for-g8-1f-powerpose-templates.72155) & [Male](https://f95zone.to/threads/g8m-expressions-for-g8-1m-powerpose-templates.89655)
-- New Faces Expressions for [Female](https://www.daz3d.com/new-faces--expressions-for-genesis-81-female-and-victoria-81) & [Male](https://www.daz3d.com/new-faces-expressions-for-genesis-81-male-and-michael-81)
-- Face Control Expansion for [Female](https://www.daz3d.com/face-control-expansion-for-genesis-81-female) & [Male](https://www.daz3d.com/face-control-expansion-for-genesis-81-male)
-- 101 Expression for [Female](https://www.daz3d.com/101-expression-library-with-dials-for-the-genesis-8-female) & [Male](https://www.daz3d.com/101-expression-library-with-dials-for-the-genesis-8-male)
-- [V 100 Expressions The Gold Collection 2](https://www.daz3d.com/v-100-expressions-the-gold-collection-2-for-genesis-81-female)
-- 100 Must Have Expressions [Female](https://www.daz3d.com/100-must-have-expressions-for-genesis-8-female-s) & [Male](https://www.daz3d.com/100-must-have-expressions-for-genesis-8-males) & [Volume 2](https://www.daz3d.com/100-must-have-expressions-volume-2-for-genesis-8-females)
-- [True Feelings Expressions](https://www.daz3d.com/true-feelings-expressions-for-genesis-81-females)
-- [Every Day Emotions](https://www.daz3d.com/every-day-emotions-for-genesis-81-female)
-- [Z So Suave - Michael 8](https://www.daz3d.com/z-so-suave-dialable-and-one-click-expressions-for-michael-8)
-
-### Cattivo
-
-- [Z Devilish Smiles](https://www.daz3d.com/z-devilish-smiles-and-expressions-for-genesis-3-and-8)
-- [My Rules](https://www.daz3d.com/my-rules--expressions-for-genesis-8-male-and-christian-8)
 
 ## Hair
 - [OOT MEGA Updo 2 Hair](https://www.daz3d.com/mega-updo-2-hair-for-genesis-8-and-81-females)
