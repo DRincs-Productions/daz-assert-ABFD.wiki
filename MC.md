@@ -23,9 +23,6 @@
 Trail Running Shoes 5 Male
 
 
-## Expression
-
-- G8 Expressions for G8.1 [Female](https://f95zone.to/threads/g8f-expressions-for-g8-1f-powerpose-templates.72155) & [Male](https://f95zone.to/threads/g8m-expressions-for-g8-1m-powerpose-templates.89655)
 
 
 
