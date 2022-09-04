@@ -23,10 +23,10 @@
 Trail Running Shoes 5 Male
 
 
-## Expressions
+## Expression
 
-- [Emotional Guy](https://www.daz3d.com/emotional-guy-expressions-for-genesis-8-male-s-and-owen-8)
-- [Modern Man](https://www.daz3d.com/modern-man--expressions-for-genesis-8-male-and-diego-8)
+- G8 Expressions for G8.1 [Female](https://f95zone.to/threads/g8f-expressions-for-g8-1f-powerpose-templates.72155) & [Male]
+
 
 ## Pose
 - [Teen](https://github.com/DRincs-Productions/daz-assert-posing/wiki/Pose#teen)
