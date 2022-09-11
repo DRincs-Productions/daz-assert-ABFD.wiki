@@ -10,6 +10,4 @@
 
 - [dForce Casual Suit](https://www.daz3d.com/dforce-casual-suit-for-genesis-81-males)
 
-##### Expressions
 
-- [The Reporter](https://www.daz3d.com/the-reporter--expressions-for-genesis-81-male-and-fred-81)
