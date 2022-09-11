@@ -9,5 +9,4 @@
 ##### Normal Clotes 01
 
 - [dForce Casual Suit](https://www.daz3d.com/dforce-casual-suit-for-genesis-81-males)
-
-
+- [Streetscape Outfit](https://www.daz3d.com/streetscape-outfit-for-genesis-8-males) & [Texture](https://www.daz3d.com/streetscape-outfit-textures)
