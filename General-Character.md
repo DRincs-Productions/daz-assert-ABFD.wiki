@@ -26,7 +26,6 @@
 ## Clothes
 
 - Genesis 8 Female MEGA Wardrobe [1](https://www.daz3d.com/genesis-8-female-mega-wardrobe) & [Textures](https://www.daz3d.com/genesis-8-female-mega-wardrobe-indispensable-textures), [2](https://www.daz3d.com/mega-wardrobe-2-for-genesis-8-females) & [Textures](https://www.daz3d.com/texture-expansion-for-mega-wardrobe-2)
-- Genesis 8 Male MEGA Wardrobe [1](https://www.daz3d.com/genesis-8-male-mega-wardrobe) & [Textures](https://www.daz3d.com/oot-mega-wardrobe-male-combination-textures)
 - [Alt Style Glasses](https://www.daz3d.com/alt-style-glasses-for-genesis-8-males-and-females)
 - [Sneaker Selection](https://www.daz3d.com/sneaker-selection-for-genesis-8-male-and-michael-81)
 - dForce Casual [Closet](https://www.daz3d.com/dforce-casual-closet-for-genesis-8-females) & [Closet Skirt](https://www.daz3d.com/dforce-casual-closet-skirt-collection-for-genesis-8-females) & [Dallas Closet](https://www.daz3d.com/dforce-dallas-closet-for-genesis-8-females) & [Textures](https://www.daz3d.com/fundamental-textures-for-oot-casual-closet) & [Textures](https://www.daz3d.com/fundamental-textures-for-oot-casual-closet-skirt-collection)
