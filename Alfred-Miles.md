@@ -3,7 +3,8 @@
 * [Justus for Darius 8](https://www.daz3d.com/justus-for-darius-8)
 * [Stylish Hair and Beard](https://www.daz3d.com/stylish-hair-and-beard-for-genesis-3-and-8-males)
 
-##### Normal Clotes 01
+## Normal Clotes 01
+* [Classic Boy](https://www.daz3d.com/classic-boy-scout-for-genesis-8-males)
 
 ## Texture
 
