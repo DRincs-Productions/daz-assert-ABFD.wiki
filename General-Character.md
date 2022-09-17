@@ -35,6 +35,7 @@
 * [Unisex Jewelry](https://www.daz3d.com/unisex-jewelry-for-genesis-8-males--females)
 * [Gauged Ears](https://www.daz3d.com/gauged-ears-for-genesis-8-male-s)
 * dForce Mood [I](https://www.renderosity.com/rr/mod/bcs/dforce-mood-outfit-for-genesis-8-females/144803) & [II](https://www.renderosity.com/rr/mod/bcs/index.php?ViewProduct=145442) & [Textures](https://www.renderosity.com/rr/mod/bcs/emotional-for-dforce-mood-outfit-g8f/144804) & [Textures](https://www.renderosity.com/rr/mod/bcs/tantrum-for-dforce-mood-outfit-for-genesis-8-females/144862) (Da spostare nel personaggio in cui è usato)
+* KuJ Kawaii Fashion Socks and Shoes Collection [I](https://www.daz3d.com/kuj-kawaii-fashion-socks-and-shoes-collection-i) & [II](https://www.daz3d.com/kuj-kawaii-fashion-socks-and-shoes-collection-ii-for-genesis-8-and-81-females)
 
 ## Man Underwear
 
