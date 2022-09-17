@@ -61,6 +61,7 @@ https://www.daz3d.com/dforce-hd-wet-and-dry-classic-dress-for-genesis-8-females
 * Genesis 8 Female Body Morph Resource Kit [1](https://www.daz3d.com/genesis-8-female-body-morph-resource-kit), [2](https://www.daz3d.com/genesis-8-female-body-morph-resource-kit-2), & [3](https://www.daz3d.com/genesis-8-female-body-morph-resource-kit-3)
 * Z Late Teen Years
 * Husky Guy
+* [Z Kissable Lip Shapes](https://www.daz3d.com/z-kissable-lip-shapes-and-expressions-for-genesis-81)
 
 <https://www.daz3d.com/ng-hd-navel-morphs-for-genesis-8-and-81-female>
 
@@ -85,7 +86,6 @@ https://www.daz3d.com/dforce-hd-wet-and-dry-classic-dress-for-genesis-8-females
 
 ## Morphs to accentuate corruption
 
-- [Z Sensuous Lip Morphs](https://www.daz3d.com/z-sensuous-lip-morphs-for-genesis-8-female)
 
 
 ## Morphs Zev0
