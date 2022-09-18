@@ -44,7 +44,6 @@
 - [Intimates for Genesis 8 Male](https://www.daz3d.com/intimates-for-genesis-8-male-s)
 - [dForce Stellan Lounge](https://www.daz3d.com/dforce-stellan-lounge-wear-for-genesis-8-males) & [Texture](https://www.daz3d.com/dforce-stellan-lounge-wear-elan)
 - [dForce Pajamas](https://www.daz3d.com/dforce-pajamas-for-genesis-8-males) & [Texture](https://www.daz3d.com/dforce-pajamas-comfort)
-* [JW Jewelry](https://www.daz3d.com/jw-jewelry-for-genesis-81-female)
 
 ## Intimo
 
