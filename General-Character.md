@@ -37,6 +37,8 @@
 * dForce Mood [I](https://www.renderosity.com/rr/mod/bcs/dforce-mood-outfit-for-genesis-8-females/144803) & [II](https://www.renderosity.com/rr/mod/bcs/index.php?ViewProduct=145442) & [Textures](https://www.renderosity.com/rr/mod/bcs/emotional-for-dforce-mood-outfit-g8f/144804) & [Textures](https://www.renderosity.com/rr/mod/bcs/tantrum-for-dforce-mood-outfit-for-genesis-8-females/144862) (Da spostare nel personaggio in cui è usato)
 * KuJ Kawaii Fashion Socks and Shoes Collection [I](https://www.daz3d.com/kuj-kawaii-fashion-socks-and-shoes-collection-i) & [II](https://www.daz3d.com/kuj-kawaii-fashion-socks-and-shoes-collection-ii-for-genesis-8-and-81-females)
 * [Stockings and Socks Fashion](https://www.daz3d.com/stockings-and-socks-fashion-for-genesis-8-female)
+* [JW Jewelry](https://www.daz3d.com/jw-jewelry-for-genesis-81-female)
+
 ## Man Underwear
 
 - [Intimates for Genesis 8 Male](https://www.daz3d.com/intimates-for-genesis-8-male-s)
