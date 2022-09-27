@@ -17,6 +17,3 @@
 - [Easygoing Outfit](https://www.daz3d.com/easygoing-outfit-for-genesis-8-females)
 - [X-Fashion Spring Leather](https://www.daz3d.com/x-fashion-spring-leather-outfit-for-genesis-8-females)
 
-## Expressions
-
-- [Soft Expressions Collection 2](https://www.daz3d.com/soft-expressions-collection-2-for-genesis-8-females)
