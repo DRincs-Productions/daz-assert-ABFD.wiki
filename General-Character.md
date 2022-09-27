@@ -56,7 +56,7 @@ https://www.daz3d.com/dforce-hd-wet-and-dry-classic-dress-for-genesis-8-females
 
 ### Tattoo
 
-- Inked [19](https://www.daz3d.com/inked-vol22-just-portraits-for-genesis-8-females), [22](https://www.daz3d.com/inked-vol19-the-little-things-2-for-genesis-8-females)
+- Inked  [19](https://www.daz3d.com/inked-vol19-the-little-things-2-for-genesis-8-females) & [22](https://www.daz3d.com/inked-vol22-just-portraits-for-genesis-8-females)
 
 
 ## Morphs
