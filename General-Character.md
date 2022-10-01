@@ -40,11 +40,11 @@
 * [JW Jewelry](https://www.daz3d.com/jw-jewelry-for-genesis-81-female)
 * [Unisex Jewelry](https://www.daz3d.com/unisex-jewelry-for-genesis-8-males--females)
 ### Pajamas & Intimo
-- [Intimates for Genesis 8 Male](https://www.daz3d.com/intimates-for-genesis-8-male-s)
-- [dForce Stellan Lounge](https://www.daz3d.com/dforce-stellan-lounge-wear-for-genesis-8-males) & [Texture](https://www.daz3d.com/dforce-stellan-lounge-wear-elan)
-- [dForce Pajamas](https://www.daz3d.com/dforce-pajamas-for-genesis-8-males) & [Texture](https://www.daz3d.com/dforce-pajamas-comfort)
-- [Easy Bras for Genesis](https://www.daz3d.com/easy-bras-for-genesis-8-and-81-females)
-- [Sexy Skinz - Panties Collection](https://www.daz3d.com/sexy-skinz--panties-collection-for-genesis-81-females)
+* [Intimates for Genesis 8 Male](https://www.daz3d.com/intimates-for-genesis-8-male-s)
+* [dForce Stellan Lounge](https://www.daz3d.com/dforce-stellan-lounge-wear-for-genesis-8-males) & [Texture](https://www.daz3d.com/dforce-stellan-lounge-wear-elan)
+* [dForce Pajamas](https://www.daz3d.com/dforce-pajamas-for-genesis-8-males) & [Texture](https://www.daz3d.com/dforce-pajamas-comfort)
+* [Easy Bras for Genesis](https://www.daz3d.com/easy-bras-for-genesis-8-and-81-females)
+* [Sexy Skinz - Panties Collection](https://www.daz3d.com/sexy-skinz--panties-collection-for-genesis-81-females)
 ### Glasses
 * [Alt Style Glasses](https://www.daz3d.com/alt-style-glasses-for-genesis-8-males-and-females)
 
@@ -54,23 +54,18 @@
 
 ### Tattoo
 
-- Inked  [19](https://www.daz3d.com/inked-vol19-the-little-things-2-for-genesis-8-females) & [22](https://www.daz3d.com/inked-vol22-just-portraits-for-genesis-8-females) & [25](https://www.renderosity.com/rr/mod/bcs/?ViewProduct=142132) & [27](https://www.renderosity.com/rr/mod/bcs/?ViewProduct=142132)
+* Inked  [19](https://www.daz3d.com/inked-vol19-the-little-things-2-for-genesis-8-females) & [22](https://www.daz3d.com/inked-vol22-just-portraits-for-genesis-8-females) & [25](https://www.renderosity.com/rr/mod/bcs/?ViewProduct=142132) & [27](https://www.renderosity.com/rr/mod/bcs/?ViewProduct=142132)
 
 
 ## Morphs
 
 * Genesis 8 Female Body Morph Resource Kit [1](https://www.daz3d.com/genesis-8-female-body-morph-resource-kit), [2](https://www.daz3d.com/genesis-8-female-body-morph-resource-kit-2), & [3](https://www.daz3d.com/genesis-8-female-body-morph-resource-kit-3)
-* Z Late Teen Years
-* Husky Guy
+* [NG HD Navel](https://www.daz3d.com/ng-hd-navel-morphs-for-genesis-8-and-81-female)
+* [Z Late Teen Years](https://www.daz3d.com/z-late-teen-years-shape-and-pose-mega-set)
+* [Z Husky Guy Shape](https://www.daz3d.com/z-husky-guy-shape-preset-and-poses-for-genesis-8-male)
 * [Z Kissable Lip Shapes](https://www.daz3d.com/z-kissable-lip-shapes-and-expressions-for-genesis-81)
-
-<https://www.daz3d.com/ng-hd-navel-morphs-for-genesis-8-and-81-female>
-
-
-<https://www.daz3d.com/z-all-natural-morphs-and-pose-mega-set>
-
-
-<https://www.daz3d.com/z-glamorous-curves-shape-and-pose-mega-set>
+* [Z All Natural Morphs](https://www.daz3d.com/z-all-natural-morphs-and-pose-mega-set)
+* [Z Glamorous Curves](https://www.daz3d.com/z-glamorous-curves-shape-and-pose-mega-set)
 
 
 
