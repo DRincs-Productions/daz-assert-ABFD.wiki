@@ -11,6 +11,7 @@
 * [Darius 8](https://www.daz3d.com/darius-8)
 ### Olther
 * [Make Me Teen](https://www.daz3d.com/make-me-teen-for-genesis-8-females)
+* [Mobility Equipment](https://www.daz3d.com/mobility-equipment-for-genesis-2-3-and-8-males-s-and-female-s)
 
 ## Hair
 * [OOT MEGA Updo 2 Hair](https://www.daz3d.com/mega-updo-2-hair-for-genesis-8-and-81-females)
@@ -28,7 +29,6 @@
 * Genesis 8 Female MEGA Wardrobe [1](https://www.daz3d.com/genesis-8-female-mega-wardrobe) & [Textures](https://www.daz3d.com/genesis-8-female-mega-wardrobe-indispensable-textures), [2](https://www.daz3d.com/mega-wardrobe-2-for-genesis-8-females) & [Textures](https://www.daz3d.com/texture-expansion-for-mega-wardrobe-2)
 * dForce Casual [Closet](https://www.daz3d.com/dforce-casual-closet-for-genesis-8-females) & [Closet Skirt](https://www.daz3d.com/dforce-casual-closet-skirt-collection-for-genesis-8-females) & [Dallas Closet](https://www.daz3d.com/dforce-dallas-closet-for-genesis-8-females) & [Textures](https://www.daz3d.com/fundamental-textures-for-oot-casual-closet) & [Textures](https://www.daz3d.com/fundamental-textures-for-oot-casual-closet-skirt-collection)
 * [Formal MEGA Wardrobe](https://www.daz3d.com/formal-mega-wardrobe-for-genesis-8-females)
-* [Mobility Equipment](https://www.daz3d.com/mobility-equipment-for-genesis-2-3-and-8-males-s-and-female-s)
 * dForce Mood [I](https://www.renderosity.com/rr/mod/bcs/dforce-mood-outfit-for-genesis-8-females/144803) & [II](https://www.renderosity.com/rr/mod/bcs/index.php?ViewProduct=145442) & [Textures](https://www.renderosity.com/rr/mod/bcs/emotional-for-dforce-mood-outfit-g8f/144804) & [Textures](https://www.renderosity.com/rr/mod/bcs/tantrum-for-dforce-mood-outfit-for-genesis-8-females/144862) (Da spostare nel personaggio in cui è usato)
 ### Shoes
 * Rare n Nirv Shoes Collection [1](https://www.daz3d.com/rare-n-nirv-shoes-collection-for-genesis-8-females) & [2](https://www.daz3d.com/rare-n-nirv-shoes-collection-2-for-genesis-8-females) & [3rd](http://www.daz3d.com/rare-n-nirv-shoes-collections-the-3rd)
