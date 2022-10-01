@@ -26,7 +26,6 @@
 ## Clothes
 
 * Genesis 8 Female MEGA Wardrobe [1](https://www.daz3d.com/genesis-8-female-mega-wardrobe) & [Textures](https://www.daz3d.com/genesis-8-female-mega-wardrobe-indispensable-textures), [2](https://www.daz3d.com/mega-wardrobe-2-for-genesis-8-females) & [Textures](https://www.daz3d.com/texture-expansion-for-mega-wardrobe-2)
-* [Alt Style Glasses](https://www.daz3d.com/alt-style-glasses-for-genesis-8-males-and-females)
 * dForce Casual [Closet](https://www.daz3d.com/dforce-casual-closet-for-genesis-8-females) & [Closet Skirt](https://www.daz3d.com/dforce-casual-closet-skirt-collection-for-genesis-8-females) & [Dallas Closet](https://www.daz3d.com/dforce-dallas-closet-for-genesis-8-females) & [Textures](https://www.daz3d.com/fundamental-textures-for-oot-casual-closet) & [Textures](https://www.daz3d.com/fundamental-textures-for-oot-casual-closet-skirt-collection)
 * [Formal MEGA Wardrobe](https://www.daz3d.com/formal-mega-wardrobe-for-genesis-8-females)
 * [Mobility Equipment](https://www.daz3d.com/mobility-equipment-for-genesis-2-3-and-8-males-s-and-female-s)
@@ -46,10 +45,12 @@
 - [dForce Pajamas](https://www.daz3d.com/dforce-pajamas-for-genesis-8-males) & [Texture](https://www.daz3d.com/dforce-pajamas-comfort)
 - [Easy Bras for Genesis](https://www.daz3d.com/easy-bras-for-genesis-8-and-81-females)
 - [Sexy Skinz - Panties Collection](https://www.daz3d.com/sexy-skinz--panties-collection-for-genesis-81-females)
+### Glasses
+* [Alt Style Glasses](https://www.daz3d.com/alt-style-glasses-for-genesis-8-males-and-females)
 
 ### Wet
-https://www.renderosity.com/rr/mod/bcs/dz-g8m-wetz/145767
-https://www.daz3d.com/dforce-hd-wet-and-dry-classic-dress-for-genesis-8-females
+* https://www.renderosity.com/rr/mod/bcs/dz-g8m-wetz/145767
+* https://www.daz3d.com/dforce-hd-wet-and-dry-classic-dress-for-genesis-8-females
 
 ### Tattoo
 
