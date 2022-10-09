@@ -46,10 +46,13 @@
 * [Easy Bras for Genesis](https://www.daz3d.com/easy-bras-for-genesis-8-and-81-females)
 * [Sexy Skinz - Panties Collection](https://www.daz3d.com/sexy-skinz--panties-collection-for-genesis-81-females)
 * [X-Fashion Spicy Lingerie](https://www.daz3d.com/x-fashion-spicy-lingerie-set-for-genesis-8-and-81-females)
-
-
-
-
+* [X-Fashion Intimates](https://www.daz3d.com/x-fashion-intimates-for-genesis-8-females)
+* [X-Fashion Private Lingerie](https://www.daz3d.com/x-fashion-private-lingerie-set-for-genesis-8-and-81-females)
+* [X-Fashion Lace Tops](https://www.daz3d.com/x-fashion-lace-tops-set-for-genesis-8-and-81-females)
+* [X-Fashion Vanity Panties](https://www.daz3d.com/x-fashion-vanity-panties-set-for-genesis-8-and-81-females)
+* [Timeless Lingerie Bundle](https://www.daz3d.com/timeless-lingerie-bundle)
+* [X-Fashion Lingerie Bottom 02](https://www.daz3d.com/x-fashion-lingerie-bottom-02-set-for-genesis-8-and-81-females)
+* [X-Fashion Lingerie Bottom](https://www.daz3d.com/x-fashion-lingerie-bottom-set-for-genesis-8-and-81-females)
 
 ### Glasses
 * [Alt Style Glasses](https://www.daz3d.com/alt-style-glasses-for-genesis-8-males-and-females)
