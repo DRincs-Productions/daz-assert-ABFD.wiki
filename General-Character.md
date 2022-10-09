@@ -45,6 +45,12 @@
 * [dForce Pajamas](https://www.daz3d.com/dforce-pajamas-for-genesis-8-males) & [Texture](https://www.daz3d.com/dforce-pajamas-comfort)
 * [Easy Bras for Genesis](https://www.daz3d.com/easy-bras-for-genesis-8-and-81-females)
 * [Sexy Skinz - Panties Collection](https://www.daz3d.com/sexy-skinz--panties-collection-for-genesis-81-females)
+* [X-Fashion Spicy Lingerie](https://www.daz3d.com/x-fashion-spicy-lingerie-set-for-genesis-8-and-81-females)
+
+
+
+
+
 ### Glasses
 * [Alt Style Glasses](https://www.daz3d.com/alt-style-glasses-for-genesis-8-males-and-females)
 
