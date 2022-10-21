@@ -1,0 +1,37 @@
+
+
+* Genesis 8 Female MEGA Wardrobe [1](https://www.daz3d.com/genesis-8-female-mega-wardrobe) & [Textures](https://www.daz3d.com/genesis-8-female-mega-wardrobe-indispensable-textures), [2](https://www.daz3d.com/mega-wardrobe-2-for-genesis-8-females) & [Textures](https://www.daz3d.com/texture-expansion-for-mega-wardrobe-2)
+* dForce Casual [Closet](https://www.daz3d.com/dforce-casual-closet-for-genesis-8-females) & [Closet Skirt](https://www.daz3d.com/dforce-casual-closet-skirt-collection-for-genesis-8-females) & [Dallas Closet](https://www.daz3d.com/dforce-dallas-closet-for-genesis-8-females) & [Textures](https://www.daz3d.com/fundamental-textures-for-oot-casual-closet) & [Textures](https://www.daz3d.com/fundamental-textures-for-oot-casual-closet-skirt-collection)
+* [Formal MEGA Wardrobe](https://www.daz3d.com/formal-mega-wardrobe-for-genesis-8-females)
+* dForce Mood [I](https://www.renderosity.com/rr/mod/bcs/dforce-mood-outfit-for-genesis-8-females/144803) & [II](https://www.renderosity.com/rr/mod/bcs/index.php?ViewProduct=145442) & [Textures](https://www.renderosity.com/rr/mod/bcs/emotional-for-dforce-mood-outfit-g8f/144804) & [Textures](https://www.renderosity.com/rr/mod/bcs/tantrum-for-dforce-mood-outfit-for-genesis-8-females/144862) (Da spostare nel personaggio in cui è usato)
+## Shoes
+* Rare n Nirv Shoes Collection [1](https://www.daz3d.com/rare-n-nirv-shoes-collection-for-genesis-8-females) & [2](https://www.daz3d.com/rare-n-nirv-shoes-collection-2-for-genesis-8-females) & [3rd](http://www.daz3d.com/rare-n-nirv-shoes-collections-the-3rd)
+* [Sneaker Selection](https://www.daz3d.com/sneaker-selection-for-genesis-8-male-and-michael-81)
+* KuJ Kawaii Fashion Socks and Shoes Collection [I](https://www.daz3d.com/kuj-kawaii-fashion-socks-and-shoes-collection-i) & [II](https://www.daz3d.com/kuj-kawaii-fashion-socks-and-shoes-collection-ii-for-genesis-8-and-81-females)
+* [Stockings and Socks Fashion](https://www.daz3d.com/stockings-and-socks-fashion-for-genesis-8-female)
+* [HL Conform Sneakers](https://www.daz3d.com/hl-conform-sneakers-for-genesis-8-and-81-males)
+## Jewelry
+* [Gauged Ears](https://www.daz3d.com/gauged-ears-for-genesis-8-male-s)
+* [JW Jewelry](https://www.daz3d.com/jw-jewelry-for-genesis-81-female)
+* [Unisex Jewelry](https://www.daz3d.com/unisex-jewelry-for-genesis-8-males--females)
+## Pajamas & Intimo
+* [Intimates for Genesis 8 Male](https://www.daz3d.com/intimates-for-genesis-8-male-s)
+* [dForce Stellan Lounge](https://www.daz3d.com/dforce-stellan-lounge-wear-for-genesis-8-males) & [Texture](https://www.daz3d.com/dforce-stellan-lounge-wear-elan)
+* [dForce Pajamas](https://www.daz3d.com/dforce-pajamas-for-genesis-8-males) & [Texture](https://www.daz3d.com/dforce-pajamas-comfort)
+* [Easy Bras for Genesis](https://www.daz3d.com/easy-bras-for-genesis-8-and-81-females)
+* [Sexy Skinz - Panties Collection](https://www.daz3d.com/sexy-skinz--panties-collection-for-genesis-81-females)
+* [X-Fashion Spicy Lingerie](https://www.daz3d.com/x-fashion-spicy-lingerie-set-for-genesis-8-and-81-females)
+* [X-Fashion Intimates](https://www.daz3d.com/x-fashion-intimates-for-genesis-8-females)
+* [X-Fashion Private Lingerie](https://www.daz3d.com/x-fashion-private-lingerie-set-for-genesis-8-and-81-females)
+* [X-Fashion Lace Tops](https://www.daz3d.com/x-fashion-lace-tops-set-for-genesis-8-and-81-females)
+* [X-Fashion Vanity Panties](https://www.daz3d.com/x-fashion-vanity-panties-set-for-genesis-8-and-81-females)
+* [Timeless Lingerie Bundle](https://www.daz3d.com/timeless-lingerie-bundle)
+* [X-Fashion Lingerie Bottom 02](https://www.daz3d.com/x-fashion-lingerie-bottom-02-set-for-genesis-8-and-81-females)
+* [X-Fashion Lingerie Bottom](https://www.daz3d.com/x-fashion-lingerie-bottom-set-for-genesis-8-and-81-females)
+
+
+## Wet
+* [DZ G8M WetZ](https://www.renderosity.com/rr/mod/bcs/dz-g8m-wetz/145767)
+* [dForce HD Wet and Dry Classic](https://www.daz3d.com/dforce-hd-wet-and-dry-classic-dress-for-genesis-8-females)
+
+
