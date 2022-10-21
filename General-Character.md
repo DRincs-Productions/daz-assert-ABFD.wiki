@@ -54,38 +54,13 @@
 * [X-Fashion Lingerie Bottom 02](https://www.daz3d.com/x-fashion-lingerie-bottom-02-set-for-genesis-8-and-81-females)
 * [X-Fashion Lingerie Bottom](https://www.daz3d.com/x-fashion-lingerie-bottom-set-for-genesis-8-and-81-females)
 
-### Glasses
-* [Alt Style Glasses](https://www.daz3d.com/alt-style-glasses-for-genesis-8-males-and-females)
 
 ### Wet
 * [DZ G8M WetZ](https://www.renderosity.com/rr/mod/bcs/dz-g8m-wetz/145767)
 * [dForce HD Wet and Dry Classic](https://www.daz3d.com/dforce-hd-wet-and-dry-classic-dress-for-genesis-8-females)
 
-### Tattoo
-
-* Inked  [19](https://www.daz3d.com/inked-vol19-the-little-things-2-for-genesis-8-females) & [22](https://www.daz3d.com/inked-vol22-just-portraits-for-genesis-8-females) & [25](https://www.renderosity.com/rr/mod/bcs/?ViewProduct=142132) & [27](https://www.renderosity.com/rr/mod/bcs/?ViewProduct=142132)
 
 
-## Morphs
-
-* Genesis 8 Female Body Morph Resource Kit [1](https://www.daz3d.com/genesis-8-female-body-morph-resource-kit), [2](https://www.daz3d.com/genesis-8-female-body-morph-resource-kit-2), & [3](https://www.daz3d.com/genesis-8-female-body-morph-resource-kit-3)
-* [NG HD Navel](https://www.daz3d.com/ng-hd-navel-morphs-for-genesis-8-and-81-female)
-* [Z Late Teen Years](https://www.daz3d.com/z-late-teen-years-shape-and-pose-mega-set)
-* [Z Husky Guy Shape](https://www.daz3d.com/z-husky-guy-shape-preset-and-poses-for-genesis-8-male)
-* [Z Kissable Lip Shapes](https://www.daz3d.com/z-kissable-lip-shapes-and-expressions-for-genesis-81)
-* [Z All Natural Morphs](https://www.daz3d.com/z-all-natural-morphs-and-pose-mega-set)
-* [Z Glamorous Curves](https://www.daz3d.com/z-glamorous-curves-shape-and-pose-mega-set)
-
-
-
-# Body Bruises
-
-- <https://www.daz3d.com/lie-body-bruises-for-genesis-3-and-8-females>
-- <https://www.daz3d.com/lie-body-bruises-for-genesis-3-and-8-males>
-- <https://www.daz3d.com/body-bruises-morphs-for-genesis-8-females>
-- <https://www.daz3d.com/body-bruises-morphs-for-genesis-8-males>
-- <https://www.daz3d.com/face-bruises-morphs-for-genesis-3--8-females>
-- <https://www.daz3d.com/face-bruises-morphs-for-genesis-3-and-8-males>
 
 
 
