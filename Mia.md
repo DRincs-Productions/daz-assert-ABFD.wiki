@@ -6,6 +6,7 @@
 * OOT Marigold Hair
 * Osuine
 * Zelie
+* [Kaitana - Beautiful](https://www.renderhub.com/sagittarius-a/kaitana-beautiful-character-for-genesis-8-and-8-1) 
 
 ## Expression
 ![image](https://user-images.githubusercontent.com/67595890/172046465-208cfd43-4a99-4497-af51-6b7aee5aacb1.png)
