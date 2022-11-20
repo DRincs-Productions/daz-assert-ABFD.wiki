@@ -9,23 +9,6 @@
 - [Classic Side](https://www.daz3d.com/classic-side-part-hair-for-genesis-3-and-8)
 - Spicy Fusion [Male(s)](http://www.daz3d.com/spicy-fusion-for-200-plus-for-genesis-8-male)
 
-## Clotes 
-
-### Normal Clotes 01
-
-- [Alt Style Outfit](https://www.daz3d.com/alt-style-outfit-for-genesis-8-male-s) & [Textures](https://www.daz3d.com/alt-style-outfit-textures)
-
-### Home Clotes 01
-
-- [Hipster Outfit](https://www.daz3d.com/hipster-outfit-for-genesis-8-male-s)
-
-## Special Shoes 
-Trail Running Shoes 5 Male
-
-
-
-
-
 ## Pose
 - [Teen](https://github.com/DRincs-Productions/daz-assert-posing/wiki/Pose#teen)
 
