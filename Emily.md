@@ -33,8 +33,8 @@
 
 ![image](https://user-images.githubusercontent.com/67595890/208249249-0b79e372-4fad-4a01-82b9-94d1190f6179.png)     
 ![image](https://user-images.githubusercontent.com/67595890/208249306-d08b0434-cdce-47c5-a126-1768296e7a91.png)      
+![image](https://user-images.githubusercontent.com/67595890/208249424-cc310527-6652-424a-acb7-4f7ba73646cb.png)       
 
    
-![alt text](/DRincs-Productions/ABFD-assert/blob/main/Characters/Main/Emily%20Moles%20Body.png "Emily Moles Body")   
 ![alt text](/DRincs-Productions/ABFD-assert/blob/main/Characters/Main/Emily%20Moles%20Face.png "Emily Moles Face")   
 ![alt text](/DRincs-Productions/ABFD-assert/blob/main/Characters/Main/Emily%20Eyebrows.png "Emily Eyebrows")   
