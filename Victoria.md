@@ -4,12 +4,3 @@
 ## Home Clotes
 
 - [Joy Underwear](https://f95zone.to/threads/joy-underwear-versus-secrets-for-genesis-8-females.22585)
-- [Easygoing Outfit](https://www.daz3d.com/easygoing-outfit-for-genesis-8-females)
-
-## Clothes
-### Clothes for going out
-
-- [Summers End Outfit](https://www.daz3d.com/summers-end-outfit-for-genesis-81-females) & [Textures](https://www.daz3d.com/summers-end-outfit-textures)
-- [Easygoing Outfit](https://www.daz3d.com/easygoing-outfit-for-genesis-8-females)
-- [X-Fashion Spring Leather](https://www.daz3d.com/x-fashion-spring-leather-outfit-for-genesis-8-females)
-
