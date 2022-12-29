@@ -1,8 +1,4 @@
 
-
-- [P3D Paris](https://www.daz3d.com/p3d-paris-hd-for-genesis-81-female)
-- [P3D Aria](https://www.daz3d.com/p3d-aria-hd-for-genesis-8-female)
-- [Ginny HD](https://www.daz3d.com/ginny-hd-for-genesis-8-and-81-female)
 - [2021-09 hair](https://www.daz3d.com/2021-09-hair-for-genesis-8-and-81-females)
 
 ## Home Clotes
