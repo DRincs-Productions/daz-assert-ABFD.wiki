@@ -1,4 +1,3 @@
-- [Lucas 8](https://www.daz3d.com/lucas-8-pro-bundle)
 - [Owen 8 HD](https://www.daz3d.com/owen-8-hd-add-on)
 - [Potono](http://www.daz3d.com/potono-for-genesis-8-male)
 - [Tween ROCCO](https://www.renderosity.com/rr/mod/bcs/tween-rocco-for-g8m/125058)
