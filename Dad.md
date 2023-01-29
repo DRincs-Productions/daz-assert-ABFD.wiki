@@ -1,2 +1,0 @@
-- [Edward 8](https://www.daz3d.com/edward-8)
-- [Commander Hair](https://www.daz3d.com/commander-hair-for-genesis-3-and-8-male-s)
