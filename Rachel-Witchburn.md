@@ -13,9 +13,3 @@
 # Hair
 - [2021-04 Hair](https://www.daz3d.com/2021-04-hair-for-genesis-8-and-81-females)
 
-##### Normal Clothes 01
-
-- [dForce Mood Outfit](https://www.renderosity.com/rr/mod/bcs/?ViewProduct=144803) & [Textures 1](https://www.renderosity.com/rr/mod/bcs/emotional-for-dforce-mood-outfit-g8f/144804) & [Textures 2](https://www.renderosity.com/rr/mod/bcs/?ViewProduct=144862)
-- [dForce Sunny Days](https://www.daz3d.com/dforce-sunny-days-outfit-for-genesis-8-females) & [Textures](https://www.daz3d.com/dforce-sunny-days-textures)
-
-##### Expressions
